@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+<body>
+    <!-- Announcement -->
+    <div class="announcement">
+        Thoughtfully chosen. Beautifully made.<span>Complimentary delivery on selected orders $100+</span>
+    </div>
+
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="index.html" class="logo">SHOPVIA</a>
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop all</a>
+            <a href="arrivals.html">New arrivals</a>
+            <a href="about.html">Our story</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="search-button" id="searchToggle" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button class="account-button" aria-label="Account">
+                <i class="fa-regular fa-user"></i>
+            </button>
+
+            <button class="cart-button" id="openCart" aria-label="Shopping bag">
+                <i class="fa-solid fa-bag-shopping"></i><span id="cartCount">0</span>
+            </button>
+        </div>
+
+        <button class="menu-button" id="menuButton" aria-label="Open navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+
+    <!-- SEARCH PANEL -->
+    <div class="search-panel" id="searchPanel">
+        <input type="search" id="searchInput" placeholder="Search our collection...">
+        <button id="closeSearch" aria-label="Close search"><i class="fa-solid fa-xmark"></i></button>
+    </div> 
+
+
+    <main>
+        <!-- CONTACT HERO -->
+        <section class="contact-hero">
+            <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+            <h1>Let's start a<br>conversation.</h1>
+            <p>Whether you have a question about an order,our collection or simply want to say hello,we're always happy to help.</p>
+        </section>
+
+        <!-- CONTACT CONTENT -->
+        <section class="contact-section">
+            <div class="contact-info">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h2>We're here to help.</h2>
+                <p class="contact-description">Have something on your mind? Reach out to us through any of the channels below.</p>
+
+
+                <!-- EMAIL -->
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-regular fa-envelope"></i>
+                    </div>
+
+                    <div>
+                        <h3>Email us</h3>
+                        <p>hello@shopvia.com</p>
+                    </div>
+                </div>
+
+
+                <!-- PHONE -->
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+
+                    <div>
+                        <h3>Call us</h3>
+                        <p>+254 700 000 000</p>
+                    </div>
+                </div>
+
+
+                <!-- LOCATION -->
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+
+                    <div>
+                        <h3>Find us</h3>
+                        <p>Nairobi, Kenya</p>
+                    </div>
+                </div>
+
+
+                <!-- BUSINESS HOURS -->
+                <div class="business-hours">
+                    <h3>When we're available</h3>
+
+                    <div>
+                        <span>Monday – Friday</span>
+                        <span>9:00 AM – 5:00 PM</span>
+                    </div>
+
+                    <div>
+                        <span>Saturday</span>
+                        <span>10:00 AM – 2:00 PM</span>
+                    </div>
+
+                    <div>
+                        <span>Sunday</span>
+                        <span>Closed</span>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form-container">
+                <p class="eyebrow">SEND US A MESSAGE</p>
+                <h2>How can we help?</h2>
+                <p class="form-description">Fill in the form below and we'll get back to you as soon as possible.</p>
+
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First name</label>
+                            <input type="text" id="firstName"
+                            placeholder="Your first name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lastName">Last name</label>
+                            <input type="text" id="lastName"
+                            placeholder="Your last name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" placeholder="you@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" required>
+                            <option value="">Select a subject</option>
+                            <option>Order enquiry</option>
+                            <option>Product information</option>
+                            <option>Shipping and delivery</option>
+                            <option>Returns and refunds</option>
+                            <option>Other enquiry</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your message</label>
+                        <textarea id="message" rows="6"
+                        placeholder="Tell us how we can help..."
+                        required></textarea>
+                    </div>
+
+
+                    <button type="submit" class="contact-submit">
+                        Send message
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                    <p id="formMessage"></p>
+                </form>
+            </div>
+        </section>
+
+
+        <!-- FAQ SECTION -->
+        <section class="contact-faq">
+            <p class="eyebrow">A LITTLE HELP</p>
+            <h2>Frequently asked questions.</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>How can I track my order?</h3>
+                    <p>Contact our support team with your order details for assistance.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What is your delivery time?</h3>
+                    <p>Delivery times depend on your location and the selected delivery option.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can I return a product?</h3>
+                    <p>Contact our team for assistance with returns and available options.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-brand">
+            <h2>SHOPVIA</h2>
+            <p>Thoughtful provisions for table and pantry.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="collections.html">Collections</a>
+            <a href="about.html">Our Story</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Customer Care</h4>
+            <a href="#">Shipping & Delivery</a>
+            <a href="#">Returns</a>
+            <a href="#">Contact Us</a>
+            <a href="#">FAQs</a>
+        </div>
+
+        <div class="footer-social">
+            <h4>Follow our journey</h4>
+            <a href="https://www.instagram.com/accounts/login/"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://x.com/twitt_login"><i class="fa-brands fa-x"></i></a>
+            <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+
+        <div class="copyright">
+            © 2026 SHOPVIA. All rights reserved.
+        </div>
+
+    </footer>
+
+    <script src="index.js"></script>
+    <script src="contact.js"></script>
+
+</body>
+</html>

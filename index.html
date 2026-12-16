@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        Thoughtfully chosen. Beautifully made.<span>Complimentary delivery on selected orders $100+</span>
+    </div>
+
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="index.html" class="logo">SHOPVIA</a>
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html" class="active-link">Home</a>
+            <a href="shop.html">Shop all</a>
+            <a href="arrivals.html">New arrivals</a>
+            <a href="about.html">Our story</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="search-button" id="searchToggle" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button class="account-button" aria-label="Account">
+                <i class="fa-regular fa-user"></i>
+            </button>
+
+            <button class="cart-button" id="openCart" aria-label="Shopping bag">
+                <i class="fa-solid fa-bag-shopping"></i><span id="cartCount">0</span>
+            </button>
+        </div>
+
+        <button class="menu-button" id="menuButton" aria-label="Open navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+
+    <!-- SEARCH PANEL -->
+    <div class="search-panel" id="searchPanel">
+        <input type="search" id="searchInput" placeholder="Search our collection...">
+        <button id="closeSearch" aria-label="Close search"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">THOUGHTFULLY SELECTED</p>
+                <h1>Good things.<br>Chosen with care.</h1>
+                <p class="hero-description">Considered essentials for a more beautiful everyday.Discover timeless pieces made to be loved, used and treasured.</p>
+                <a href="shop.html" class="primary-button" style="border-radius: 4px;">Explore the collection<i class="fa-solid fa-arrow-right"></i></a>
+                <a href="about.html" class="primary-button2" style="border-radius: 4px;">Learn more<i class="fa-solid fa-arrow-right"></i></a>
+                <p class="small-note">Made for living. Chosen for lasting.</p>
+            </div>
+
+            <div class="hero-image">
+                <img src="cover.png" alt="our cover photo" style="border-radius: 7px;">
+                <div class="image-caption">
+                    <span>THE EVERYDAY EDIT</span>
+                    <span>Discover more ↗</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Category introduction -->
+        <section class="category-intro" id="collections">
+            <div>
+                <p class="eyebrow">EXPLORE OUR WORLD</p>
+                <h2>Curated for the considered home.</h2>
+            </div>
+            <p>Thoughtful objects, beautiful ingredients and timeless pieces for the rituals of everyday life.</p>
+        </section>
+
+
+        <!-- PRODUCT COLLECTION -->
+        <section class="shop-section" id="shop">
+            <div class="section-header">
+
+                <div>
+                    <p class="eyebrow">A COLLECTION OF CONSIDERED PIECES</p>
+                    <h2>The considered collection</h2>
+                    <p>Beautifully made essentials for everyday living.</p>
+                </div>
+
+                <a href="shop.html" class="view-all">View all products →</a>
+            </div>
+
+
+            <!-- PRODUCTS -->
+            <div class="product-grid" id="productGrid">
+
+                <!-- PRODUCT 1 -->
+                <article class="product-card" data-name="the everyday tote">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700" alt="Burgundy everyday leather tote"><span class="product-tag">BESTSELLER</span>
+                        <button class="wishlist" aria-label="Add to favourites"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+
+                    <div class="product-details">
+                        <h3>The everyday tote</h3>
+                        <p>Soft leather · Burgundy</p>
+
+                        <div class="product-price">
+                            <strong>KSh 8,500</strong>
+                        </div>
+
+                        <button class="add-cart" data-name="The everyday tote" data-price="8500">Add to bag</button>
+                    </div>
+                </article>
+
+                <!-- PRODUCT 2 -->
+                <article class="product-card" data-name="the sculptural vase">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=700" alt="Sculptural ceramic vase"><span class="product-tag">NEW ARRIVAL</span>
+                        <button class="wishlist" aria-label="Add to favourites"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+
+                    <div class="product-details">
+                        <h3>The sculptural vase</h3>
+                        <p>Handcrafted ceramic · Ivory</p>
+
+                        <div class="product-price">
+                            <strong>KSh 4,200</strong>
+                        </div>
+
+                        <button class="add-cart" data-name="The sculptural vase" data-price="4200">Add to bag</button>
+                    </div>
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+                <article class="product-card" data-name="the cashmere scarf">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=700" alt="Neutral cashmere scarf">
+                        <button class="wishlist" aria-label="Add to favourites"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+
+                    <div class="product-details">
+                        <h3>The cashmere scarf</h3>
+                        <p>Soft cashmere blend · Oatmeal</p>
+
+                        <div class="product-price">
+                            <strong>KSh 6,800</strong>
+                        </div>
+
+                        <button class="add-cart"
+                                data-name="The cashmere scarf"
+                                data-price="6800">
+                            Add to bag
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- PRODUCT 4 -->
+                <article class="product-card" data-name="the everyday sunglasses">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=700" alt="Classic brown sunglasses">
+                        <button class="wishlist" aria-label="Add to favourites"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+
+                    <div class="product-details">
+                        <h3>The everyday sunglasses</h3>
+                        <p>Classic frame · Tortoiseshell</p>
+
+                        <div class="product-price">
+                            <strong>KSh 3,900</strong>
+                        </div>
+
+                        <button class="add-cart" data-name="The everyday sunglasses" data-price="3900">Add to bag</button>
+                    </div>
+                </article>
+            </div>
+
+            <p id="noResults" hidden>No products found.</p>
+
+        </section>
+
+
+        <!-- EDITORIAL SECTION -->
+        <section class="editorial" id="story">
+            <div class="editorial-image">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200" alt="Beautiful neutral luxury living room">
+            </div>
+
+
+            <div class="editorial-content">
+                <p class="eyebrow">A MORE CONSIDERED WAY OF LIVING</p>
+                <h2>Less, but more<br>meaningful.</h2>
+                <p>A collection of beautiful, practical and purposeful pieces chosen to bring a little more intention to everyday life.</p>
+                <a href="about.html" class="text-link"> Discover our philosophy → </a>
+            </div>
+        </section>
+
+
+        <!-- BRAND BENEFITS -->
+        <section class="benefits">
+            <div class="benefit">
+                <i class="fa-solid fa-box"></i>
+
+                <div>
+                    <h4>On the house</h4>
+                    <p>Free delivery on selected orders</p>
+                </div>
+            </div>
+
+            <div class="benefit">
+                <i class="fa-solid fa-heart"></i>
+
+                <div>
+                    <h4>Take your time</h4>
+                    <p>Considered pieces, chosen with care</p>
+                </div>
+            </div>
+
+            <div class="benefit">
+                <i class="fa-solid fa-star"></i>
+
+                <div>
+                    <h4>Made for everyday</h4>
+                    <p>Timeless essentials to treasure</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-brand">
+            <h2>SHOPVIA</h2>
+            <p>Thoughtful provisions for table and pantry.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="collections.html">Collections</a>
+            <a href="about.html">Our Story</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Customer Care</h4>
+            <a href="#">Shipping & Delivery</a>
+            <a href="#">Returns</a>
+            <a href="#">Contact Us</a>
+            <a href="#">FAQs</a>
+        </div>
+
+        <div class="footer-social">
+            <h4>Follow our journey</h4>
+            <a href="https://www.instagram.com/accounts/login/"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://x.com/twitt_login"><i class="fa-brands fa-x"></i></a>
+            <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+
+        <div class="copyright">
+            © 2026 SHOPVIA. All rights reserved.
+        </div>
+
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
